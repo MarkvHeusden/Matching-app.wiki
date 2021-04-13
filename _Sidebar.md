@@ -1,25 +1,25 @@
 ## Concept
-* [Ideas & Concept](https://github.com/cmda-bt/pt-course-20-21/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Ideas & Concept](https://github.com/MarkvHeusden/Matching-app/wiki/concept)
+* [Job Stories](https://github.com/MarkvHeusden/Matching-app/wiki/story)
+* [Requirements](https://github.com/MarkvHeusden/Matching-app/wiki/requirements)
+* [Interface](https://github.com/MarkvHeusden/Matching-app/wiki/interface)
+* [Design & Styling](https://github.com/MarkvHeusden/Matching-app/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/MarkvHeusden/Matching-app/wiki/git)
+* [Text Editor](https://github.com/MarkvHeusden/Matching-app/wiki/editor)
+* [Command Line](https://github.com/MarkvHeusden/Matching-app/wiki/cli)
+* [Coding standards](https://github.com/MarkvHeusden/Matching-app/wiki/standards)
+* [Linters](https://github.com/MarkvHeusden/Matching-app/wiki/linters)
+* [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/MarkvHeusden/Matching-app/wiki/templating)
+* [Database structure](https://github.com/MarkvHeusden/Matching-app/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/MarkvHeusden/Matching-app/wiki/javascript)
+* [Component](https://github.com/MarkvHeusden/Matching-app/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/MarkvHeusden/Matching-app/wiki/feedback)
+* [Progress](https://github.com/MarkvHeusden/Matching-app/wiki/progress)
+* [Resources](https://github.com/MarkvHeusden/Matching-app/wiki/resources)
