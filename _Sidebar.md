@@ -5,6 +5,9 @@
 * [Interface](https://github.com/MarkvHeusden/Matching-app/wiki/interface)
 * [Design & Styling](https://github.com/MarkvHeusden/Matching-app/wiki/design)
 
+## Front-End
+* [Week 1: Progressive Enhancement Findings](https://github.com/MarkvHeusden/Matching-app/wiki/fe-w1)
+
 ## Configuration
 * [Version Control](https://github.com/MarkvHeusden/Matching-app/wiki/git)
 * [Text Editor](https://github.com/MarkvHeusden/Matching-app/wiki/editor)
