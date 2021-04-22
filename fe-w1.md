@@ -14,7 +14,11 @@ Door deze code toe te voegen wordt eerst gecheckt of querySelector ondersteund w
 
 
 ## Voorbeeld van Progressive Enhancement
+![chat](./images/escalator.jpeg)
+
 Een voorbeeld vanuit het echte leven om Progressive Enhancement mee te vergelijken zijn roltrappen. Wanneer een roltrap kapot gaat en niet meer werkt, is hij alsnog als normale trap te gebruiken. De werking is minder goed, maar hij werkt nog wel. Bij websites zou dit hetzelfde moeten werken. De website moet bruikbaar zijn, ook als de technologie niet werkt.
+
+> An escalator can never break: it can only become stairs. ~ *Mitch Hedberg*
 
 ## Bronnen
 Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd op 21 april 2021, van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-careVeroude, S. (2015, 18 mei). Ontwikkelen met progressive enhancement. Geraadpleegd op 21 april 2021, van https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
