@@ -6,7 +6,8 @@
 * [Design & Styling](https://github.com/MarkvHeusden/Matching-app/wiki/design)
 
 ## Front-End
-* [Week 1: Progressive Enhancement Findings](https://github.com/MarkvHeusden/Matching-app/wiki/fe-w1)
+* [Progressive Enhancement](https://github.com/MarkvHeusden/Matching-app/wiki/fe-w1)
+* [Codeplan](https://github.com/MarkvHeusden/Matching-app/wiki/codeplan)
 
 ## Configuration
 * [Version Control](https://github.com/MarkvHeusden/Matching-app/wiki/git)
