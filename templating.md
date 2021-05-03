@@ -1,1 +1,3 @@
 # Templating
+
+Als templating engine heb ik gekozen voor EJS. Ik heb ook nog gekeken naar andere templating engines zoals handlebars en pug. Mijn eerste keuze was dan ook pug, omdat je met behulp van pug erg snel pagina's maken. Echter zit er wel een beetje een 'learning curve' aan pug, omdat je niet zomaar HTML schrijft. Omdat ik dit blok ook al Sass wilde leren leek het mij daarom makkelijker om simpelweg EJS te kiezen, omdat dit niet veel afwijkt van standaard HTML. Ik kan immers later altijd nog pug leren als ik dat wil.
