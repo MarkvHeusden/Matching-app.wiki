@@ -16,9 +16,12 @@
 * [Coding standards](https://github.com/MarkvHeusden/Matching-app/wiki/standards)
 * [Linters](https://github.com/MarkvHeusden/Matching-app/wiki/linters)
 * [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment)
+* [Sass](https://github.com/MarkvHeusden/Matching-app/wiki/sass)
+
 ## Server-side
 * [Templating engine](https://github.com/MarkvHeusden/Matching-app/wiki/templating)
 * [Database structure](https://github.com/MarkvHeusden/Matching-app/wiki/database)
+
 ## Client-side
 * [JavaScript concepts](https://github.com/MarkvHeusden/Matching-app/wiki/javascript)
 * [Component](https://github.com/MarkvHeusden/Matching-app/wiki/component)
