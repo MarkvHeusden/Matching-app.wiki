@@ -2,7 +2,7 @@
 
 ## Scope in het kort
 
-Binnen JavaScript heb je te maken met een scope. De scope bepaalt tot welke variabelen, functies en objecten je toegang hebt binnen bepaalde delen van je code. Binnen JavaScript heb je 2 soorten scopes:
+Binnen JavaScript heb je te maken met een scope. De scope bepaalt tot welke variabelen je toegang hebt binnen bepaalde delen van je code. Binnen JavaScript heb je 2 soorten scopes:
 
 * Global scope
 * Local scope
