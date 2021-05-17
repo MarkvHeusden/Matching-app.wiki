@@ -19,7 +19,7 @@
 <!-- * [Command Line](https://github.com/MarkvHeusden/Matching-app/wiki/cli) -->
 * [Coding standards](https://github.com/MarkvHeusden/Matching-app/wiki/standards)
 * [Linters](https://github.com/MarkvHeusden/Matching-app/wiki/linters)
-* [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment)
+<!-- * [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment) -->
 * [Sass](https://github.com/MarkvHeusden/Matching-app/wiki/sass)
 
 ## Server-side
