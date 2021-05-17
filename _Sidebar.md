@@ -6,8 +6,12 @@
 * [Design & Styling](https://github.com/MarkvHeusden/Matching-app/wiki/design)
 
 ## Front-End
-* [Progressive Enhancement](https://github.com/MarkvHeusden/Matching-app/wiki/fe-w1)
+* [Progressive Enhancement](https://github.com/MarkvHeusden/Matching-app/wiki/progressive_enhancement)
 * [Codeplan](https://github.com/MarkvHeusden/Matching-app/wiki/codeplan)
+* [Scope](https://github.com/MarkvHeusden/Matching-app/wiki/scope)
+* [Context](https://github.com/MarkvHeusden/Matching-app/wiki/context)
+* [Closure](https://github.com/MarkvHeusden/Matching-app/wiki/closure)
+* [Hoisting](https://github.com/MarkvHeusden/Matching-app/wiki/hoisting)
 
 ## Configuration
 * [Version Control](https://github.com/MarkvHeusden/Matching-app/wiki/git)
