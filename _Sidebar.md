@@ -15,11 +15,9 @@
 
 ## Configuration
 * [Version Control](https://github.com/MarkvHeusden/Matching-app/wiki/git)
-* [Text Editor](https://github.com/MarkvHeusden/Matching-app/wiki/editor)
-<!-- * [Command Line](https://github.com/MarkvHeusden/Matching-app/wiki/cli) -->
+* [Text Editor](https://github.com/MarkvHeusden/Matching-app/wiki/editor) <!-- * [Command Line](https://github.com/MarkvHeusden/Matching-app/wiki/cli) -->
 * [Coding standards](https://github.com/MarkvHeusden/Matching-app/wiki/standards)
-* [Linters](https://github.com/MarkvHeusden/Matching-app/wiki/linters)
-<!-- * [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment) -->
+* [Linters](https://github.com/MarkvHeusden/Matching-app/wiki/linters) <!-- * [Deployment](https://github.com/MarkvHeusden/Matching-app/wiki/deployment) -->
 * [Sass](https://github.com/MarkvHeusden/Matching-app/wiki/sass)
 
 ## Server-side
