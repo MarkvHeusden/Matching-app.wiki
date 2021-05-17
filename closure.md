@@ -8,7 +8,7 @@ Closure is een combinatie van het bundelen van genestte functies, met referentie
 Een closure kan er voor zorgen dat je in een buitenste functie **wel** toegang hebt tot de scope van de binnenste functie.
 
 ## Voorbeelden van closure
-Een voorbeeld van een closure ziet er zo uit`:
+Een voorbeeld van een closure ziet er zo uit:
 
 ````js
 // telOpFunctie geeft een functie terug die x en y bij elkaar optelt
