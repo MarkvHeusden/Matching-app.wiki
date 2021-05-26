@@ -12,3 +12,9 @@ De extensies die ik heb geïnstalleerd zijn de volgende:
 * One Dark Pro. One Dark Pro is een thema voor VScode. Ik vind het zelf een erg fijn thema, alleen soms is het me wel iets te kleurrijk.
 * vscode-icons. Dit is een plugin die allerlei verschillende icons bevat voor je mappen en files.
 * EJS language support. Deze plugin zorgt ervoor dat EJS code in de editor ook gehighlight wordt.
+
+## Voorbeeld van mijn editor
+
+Hier kun je zien hoe mijn editor er uit ziet met mijn thema en plugins. Hij is erg kleurrijk, maar daar stoor ik mij (nog) niet aan.
+
+![](./images/theme.png)
